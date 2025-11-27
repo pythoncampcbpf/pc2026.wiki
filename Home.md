@@ -13,7 +13,7 @@ Link para o forms
 
 Procedimento para inscrição: envie um e-mail para pythoncamp@cbpf.br. Valor de R$50* a ser pago via pix (a chave pix será enviada por email). 
 
-* Estudantes de baixa-renda podem contactar a organização.
+* Estudantes que não podem arcar com a taxa de inscrição poderão receber isenção e devem contactar a organização.
 
 # Programação
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
