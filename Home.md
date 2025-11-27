@@ -1,6 +1,3 @@
-Welcome to the pc2026 wiki!
-
-
 # Informações Gerais
 
 Python-Camp: Aplicações na Física, 2 a 6 março/2026
