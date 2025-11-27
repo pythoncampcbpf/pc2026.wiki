@@ -9,7 +9,7 @@ Pré-requisito: ter conhecimentos básicos de programação em python.
 
 É necessário que cada inscrito traga seu notebook pessoal.
 
-Inscrição simbólica de R$50 a ser paga no 1ºdia do evento
+Inscrição simbólica de R$50 a ser paga no 1º dia do evento
  
 # Programação
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
