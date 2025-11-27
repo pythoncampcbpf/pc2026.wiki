@@ -2,6 +2,8 @@
 
 Python-Camp: Aplicações na Física, 2 a 6 março/2026
 
+Nosso público-alvo principal são estudantes de pós-graduação em física e áreas afins, mas isso não é uma restrição e todos os interessados ​​podem se inscrever. As vagas são limitadas.
+
 Pré-requisito: ter conhecimentos básicos de programação em python. 
 
 É necessário que cada inscrito traga seu notebook pessoal.
