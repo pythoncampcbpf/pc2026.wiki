@@ -9,7 +9,7 @@ Nosso público-alvo principal são estudantes de graduação e pós-graduação 
 Pré-requisito: ter conhecimentos básicos de programação em python e Física básica.
 # Inscrição
 
-Link para o forms
+Link para o formulário de inscrição: em breve.
 
 É necessário que cada inscrito traga seu notebook pessoal.
 
