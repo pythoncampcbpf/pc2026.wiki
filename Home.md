@@ -23,7 +23,7 @@ Procedimento para inscrição: envie um e-mail para pythoncamp@cbpf.br. Valor de
 | **10:30 - 12:00** | Hands-on | Hands-on | Hands-on | Hands-on | Hands-on |
 | **Almoço** | | | | | |
 | **13:30-14:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
-| **14:30-15:30** | **Palestra** | **Prática geral** | **Palestra** | **Prática geral** | Apresentações discentes |
+| **14:30-15:30** | **Palestra** | **Palestra** | **Palestra** | **Palestra** | Apresentações discentes |
 | **Coffee-break** | | | | | |
 | **15:45-17:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
 
