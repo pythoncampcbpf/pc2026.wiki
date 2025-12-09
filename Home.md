@@ -32,6 +32,6 @@ Procedimento para inscrição: envie um e-mail para pythoncamp@cbpf.br. Valor de
 
 (*) Estudantes que não podem arcar com a taxa de inscrição devem enviar um email com o título "Isenção". Em seguida responderemos com os procedimentos.
 
-#Edições anteriores: 
-> 2019 https://indico.cern.ch/event/785386/overview
-> 2020 https://indico.cern.ch/event/888987/overview
+# Edições anteriores: 
+* 2019 https://indico.cern.ch/event/785386/overview
+* 2020 https://indico.cern.ch/event/888987/overview
