@@ -24,13 +24,13 @@ Pré-requisito: ter conhecimentos básicos de programação em python e Física 
 
 # Inscrição
 
-Link para o formulário de inscrição: em breve.
+
+Inscrição: 
+* [Clique aqui](https://forms.gle/CeJ7NSbmf7zEEwiR7).
+* Valor de R$50  (chave-pix: )
 
 É necessário que cada inscrito traga seu notebook pessoal.
 
-Procedimento para inscrição: envie um e-mail para pythoncamp@cbpf.br. Valor de R$50* a ser pago via pix (a chave pix será enviada por email). 
-
-(*) Estudantes que não podem arcar com a taxa de inscrição devem enviar um email com o título "Isenção". Em seguida responderemos com os procedimentos.
 
 # Edições anteriores: 
 * 2019 https://indico.cern.ch/event/785386/overview
