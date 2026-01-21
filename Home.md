@@ -27,7 +27,7 @@
 
 Hands-on:
 
-| Módulo | Instrutores | Material |
+| Módulo | Instrutores | Detalhes |
 | :--- | :--- | :--- |
 | **Fases topológicas da matéria** | Dr. Rodrigo Arouca e Dra. Tatiana Rappoport | [Acessar](https://drive.google.com/file/d/1KqELMiagQvdaXlf0l4slxcODr5ud4kkj/view) |
 | **Estrutura eletrônica e Magnetismo** | Dr. Flaviano José dos Santos e Dr. Ramon Cardias | [Acessar](https://drive.google.com/file/d/1cu6BwpQXORMclW_jzmApqv7TCgtluLWt/view) |
