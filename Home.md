@@ -46,7 +46,7 @@ Palestrantes:
 
 Para ter a inscrição confirmada no evento são necessários 3 passos: 
 1. Preencher o formulário para inscrição: [link](https://forms.gle/CeJ7NSbmf7zEEwiR7).
-2. Efetue o pagamento via PIX (chave: `em breve`)
+2. Efetue o pagamento via PIX usando a chave que consta neste [link](https://github.com/pythoncampcbpf/pc2026/blob/main/chavepix.md)
 3. Envie comprovante para `pythoncamp@cbpf.br` com assunto:  
    `"Comprovante de Pagamento - Nome Completo"`
 
