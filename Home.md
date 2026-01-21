@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/pythoncampcbpf/pc2026/blob/main/main-pythoncamp.png" width="1200">
+  <img src="https://github.com/pythoncampcbpf/pc2026/blob/main/main-pythoncamp.png" width="1100">
 </p>
 
 # Informações Gerais
@@ -53,16 +53,15 @@ Após o evento, certificados de participação podem ser solicitados através do
 É necessário que cada inscrito traga seu notebook pessoal.
 
 
-# Edições anteriores: 
-* 2019 https://indico.cern.ch/event/785386/overview
-* 2020 https://indico.cern.ch/event/888987/overview
 
 # Organização:
 
-> Comitê organizador
-Rodrigo Arouca, Rodrigo Coelho e Marcelo Pires
+* Contato: pythoncamp@cbpf.br
 
-> Comitê científico:
-Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
+* Comitê organizador: Rodrigo Arouca, Rodrigo Coelho e Marcelo Pires
 
-Contato: para dúvidas, entrar em contato através do e-mail pythoncamp@cbpf.br
+* Comitê científico: Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
+
+Edições anteriores: 
+* 2019 https://indico.cern.ch/event/785386/overview
+* 2020 https://indico.cern.ch/event/888987/overview
