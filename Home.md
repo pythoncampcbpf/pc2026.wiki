@@ -11,7 +11,7 @@
 
 **📚 Pré-requisito:** Ter conhecimentos básicos de programação em Python e Física básica.
 
-**Local:** Auditório do 6º andar do Centro Brasileiro de Pesquisas Físicas (CBPF).
+**📍 Local:** Auditório do 6º andar do Centro Brasileiro de Pesquisas Físicas (CBPF).
 
 # Programação
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
@@ -26,6 +26,15 @@
 | **15:45-17:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
 
 Hands-on:
+
+
+| Módulo | Instrutores | Material |
+| :--- | :--- | :--- |
+| **🌌 Fases topológicas da matéria** | Dr. Rodrigo Arouca e Dra. Tatiana Rappoport | [🔗 Acessar](https://drive.google.com/file/d/1KqELMiagQvdaXlf0l4slxcODr5ud4kkj/view) |
+| **🧲 Estrutura eletrônica e Magnetismo** | Dr. Flaviano José dos Santos e Dr. Ramon Cardias | [🔗 Acessar](https://drive.google.com/file/d/1cu6BwpQXORMclW_jzmApqv7TCgtluLWt/view) |
+| **🔬 Matéria ativa** | Dr. Alan Maioli e Dr. Rodrigo Coelho | [🔗 Acessar](https://drive.google.com/file/d/1xO1irl4TcUZlmXf7E2QdDaZS5Vxhi2fo/view) |
+| **🌀 Teoria do Caos Clássico e Quântico** | Dr. Henrique Lima e Dr. Marcelo Pires | [🔗 Acessar](https://drive.google.com/file/d/18QW0mGC_4AIny4F1JCirOYgKGHFynKCN/view) |
+
 * [Fases topológicas da matéria](https://drive.google.com/file/d/1KqELMiagQvdaXlf0l4slxcODr5ud4kkj/view?usp=sharing): Dr. Rodrigo Arouca e
  Dra. Tatiana Rappoport 
 * [Estrutura eletrônica e Magnetismo](https://drive.google.com/file/d/1cu6BwpQXORMclW_jzmApqv7TCgtluLWt/view?usp=sharing): Dr. Flaviano José dos Santos e Dr. Ramon Cardias 
@@ -38,8 +47,8 @@ Palestrantes:
 * Roseli Wedemann (UERJ)
 
 # Inscrição
-> **⚠️ ** Data limite para inscrições e pagamento: 23 de fevereiro.
 
+**📅:**Data limite para inscrições e pagamento: 23 de fevereiro.
 * Valor da inscrição: R$ 50,00.
 
 Para ter a inscrição confirmada no evento são necessários 3 passos: 
@@ -50,7 +59,7 @@ Para ter a inscrição confirmada no evento são necessários 3 passos:
 
 Após o evento, certificados de participação podem ser solicitados através do e-mail acima.
 
-É necessário que cada inscrito traga seu notebook pessoal.
+**⚠️** É necessário que cada inscrito traga seu notebook pessoal.
 
 
 
