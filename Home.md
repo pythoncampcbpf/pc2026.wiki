@@ -61,11 +61,11 @@ Para ter a inscrição confirmada no evento são necessários 3 passos:
 
 * Contato: pythoncamp@cbpf.br
 
-* Equipe operacional: Anna Chataignier, Almério de Castro e Bete
+* Equipe operacional: Anna Chataignier, Almério Castro e Elizabeth Lemos
 
 * Comitê científico: Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
 
-* Comitê organizador: Rodrigo Arouca, Rodrigo Coelho e Marcelo Pires
+* Comitê organizador: Marcelo Pires, Rodrigo Arouca e Rodrigo Coelho
 
 
 Edições anteriores: 
