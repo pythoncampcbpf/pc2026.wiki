@@ -61,9 +61,12 @@ Para ter a inscrição confirmada no evento são necessários 3 passos:
 
 * Contato: pythoncamp@cbpf.br
 
-* Comitê organizador: Rodrigo Arouca, Rodrigo Coelho e Marcelo Pires
+* Equipe operacional: Anna Chataignier, Almério de Castro e Bete
 
 * Comitê científico: Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
+
+* Comitê organizador: Rodrigo Arouca, Rodrigo Coelho e Marcelo Pires
+
 
 Edições anteriores: 
 * 2019 https://indico.cern.ch/event/785386/overview
