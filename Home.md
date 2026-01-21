@@ -5,13 +5,13 @@
 
 # Informações Gerais
 
+**🎯 Missão:** Fortalecer a formação de recursos humanos na área de Física Teórica Computacional por meio de uma experiência prática imersiva.
 
-**Missão:** Fortalecer a formação de recursos humanos na área de Física Teórica Computacional por meio de uma experiência prática imersiva.
+**👥 Público-alvo:** Estudantes de graduação e pós-graduação em Física e áreas afins. As vagas são limitadas.
 
-**Público-alvo:** Estudantes de graduação e pós-graduação em Física e áreas afins. As vagas são limitadas.
+**📚 Pré-requisito:** Ter conhecimentos básicos de programação em Python e Física básica.
 
-**Pré-requisito:** Ter conhecimentos básicos de programação em python e Física básica.
-
+**Local:** Auditório do 6º andar do Centro Brasileiro de Pesquisas Físicas (CBPF).
 
 # Programação
 | Horário | Segunda | Terça | Quarta | Quinta | Sexta |
@@ -38,15 +38,15 @@ Palestrantes:
 * Roseli Wedemann (UERJ)
 
 # Inscrição
-
-Data limite para inscrições e pagamento: 23 de fevereiro.
+> **⚠️ ** Data limite para inscrições e pagamento: 23 de fevereiro.
 
 * Valor da inscrição: R$ 50,00.
 
 Para ter a inscrição confirmada no evento são necessários 3 passos: 
 1. Preencher o formulário para inscrição: [link](https://forms.gle/CeJ7NSbmf7zEEwiR7).
-2. Efetuar o pagamento através da Chave Pix em breve
-3. Enviar comprovante de pagamento para o e-mail pythoncamp@cbpf.br com o assunto _"Comprovante de Pagamento - Nome Completo"_. 
+2. Efetue o pagamento via PIX (chave: `em breve`)
+3. Envie comprovante para `pythoncamp@cbpf.br` com assunto:  
+   `"Comprovante de Pagamento - Nome Completo"`
 
 Após o evento, certificados de participação podem ser solicitados através do e-mail acima.
 
