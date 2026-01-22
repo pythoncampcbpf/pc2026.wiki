@@ -25,7 +25,8 @@
 | **Coffee-break** | | | | | |
 | **15:45-17:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
 
-Hands-on:
+
+💻 Módulos Hands-on
 
 | Módulo | Instrutores | Detalhes |
 | :--- | :--- | :--- |
@@ -34,7 +35,8 @@ Hands-on:
 | **Matéria ativa** | Dr. Alan Maioli e Dr. Rodrigo Coelho | [Acessar](https://drive.google.com/file/d/1xO1irl4TcUZlmXf7E2QdDaZS5Vxhi2fo/view) |
 | **Teoria do Caos Clássico e Quântico** | Dr. Henrique Lima e Dr. Marcelo Pires | [Acessar](https://drive.google.com/file/d/18QW0mGC_4AIny4F1JCirOYgKGHFynKCN/view) |
 
-Palestrantes:
+
+**🎙️ Palestrantes convidados:**
 * Gabriela Marques (CBPF) 
 * Marcio de Menezes (UFF)
 * Roseli Wedemann (UERJ)
@@ -44,15 +46,15 @@ Palestrantes:
 **📅** Data limite para inscrições e pagamento: **23 de fevereiro**.
 * Valor da inscrição: R$ 50,00.
 
-Para ter a inscrição _confirmada_ são necessários 3 passos: 
+⚠️ Para ter a inscrição _confirmada_ são necessários 3 passos: 
 1. Preencher o formulário para inscrição através deste [link](https://forms.gle/CeJ7NSbmf7zEEwiR7).
 2. Efetuar o pagamento via PIX usando a chave que consta neste [link](https://github.com/pythoncampcbpf/pc2026/blob/main/chavepix.md)
 3. Enviar o comprovante para `pythoncamp@cbpf.br` com assunto:  
    `"Comprovante de Pagamento - Nome Completo"`
 
-**⚠️** Cada inscrito deve escolher _um único módulo_ para seguir a semana inteira.
-
-**⚠️** Cada inscrito deve trazer seu notebook pessoal.
+> [!IMPORTANT]
+> * Cada inscrito deve escolher **um único módulo** para acompanhar durante toda a semana.
+> * Cada inscrito deve trazer seu notebook pessoal.
 
 **📜 Certificados:** Disponíveis após o evento mediante solicitação por email.
 
