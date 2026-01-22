@@ -57,17 +57,13 @@ Para ter a inscrição _confirmada_ são necessários 3 passos:
 **📜 Certificados:** Disponíveis após o evento mediante solicitação por email.
 
 
-# Organização:
+# Organização
 
-* Contato: pythoncamp@cbpf.br
+* **Contato:** pythoncamp@cbpf.br
+* **Equipe operacional:** Anna Chataignier, Almério Castro e Elizabeth Lemos
+* **Comitê científico:** Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
+* **Comitê organizador:** Marcelo Pires, Rodrigo Arouca e Rodrigo Coelho
 
-* Equipe operacional: Anna Chataignier, Almério Castro e Elizabeth Lemos
-
-* Comitê científico: Flaviano dos Santos, Marcelo Pires, Ramon Cardias, Rodrigo Arouca, Rodrigo Coelho e Tatiana Rappoport
-
-* Comitê organizador: Marcelo Pires, Rodrigo Arouca e Rodrigo Coelho
-
-
-Edições anteriores: 
-* 2019 https://indico.cern.ch/event/785386/overview
-* 2020 https://indico.cern.ch/event/888987/overview
+**Edições anteriores:**
+* [2019](https://indico.cern.ch/event/785386/overview)
+* [2020](https://indico.cern.ch/event/888987/overview)
