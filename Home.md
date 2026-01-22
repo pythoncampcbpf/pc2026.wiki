@@ -41,7 +41,7 @@ Palestrantes:
 
 # Inscrição
 
-**📅** Data limite para inscrições e pagamento: 23 de fevereiro.
+**📅** Data limite para inscrições e pagamento: **23 de fevereiro**.
 * Valor da inscrição: R$ 50,00.
 
 Para ter a inscrição _confirmada_ são necessários 3 passos: 
