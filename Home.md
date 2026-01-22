@@ -50,9 +50,9 @@ Para ter a inscrição _confirmada_ são necessários 3 passos:
 3. Enviar o comprovante para `pythoncamp@cbpf.br` com assunto:  
    `"Comprovante de Pagamento - Nome Completo"`
 
-**⚠️** É necessário que cada inscrito traga seu notebook pessoal.
+**⚠️** Cada inscrito deve escolher _um único módulo_ para seguir a semana inteira.
 
-**⚠️** Cada inscrito deve escolher um módulo para seguir a semana inteira.
+**⚠️** Cada inscrito deve trazer seu notebook pessoal.
 
 **📜 Certificados:** Disponíveis após o evento mediante solicitação por email.
 
