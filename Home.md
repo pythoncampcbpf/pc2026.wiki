@@ -52,7 +52,7 @@
 3. Enviar o comprovante para `pythoncamp@cbpf.br` com assunto:  
    `"Comprovante de Pagamento - Nome Completo"`
 
-> [!Importante]
+> [!Obs:]
 > * Cada inscrito deve escolher **um único módulo** para acompanhar durante toda a semana.
 > * Cada inscrito deve trazer seu notebook pessoal.
 
