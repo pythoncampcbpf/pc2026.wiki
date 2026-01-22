@@ -44,10 +44,10 @@ Palestrantes:
 **📅** Data limite para inscrições e pagamento: 23 de fevereiro.
 * Valor da inscrição: R$ 50,00.
 
-Para ter a inscrição confirmada no evento são necessários 3 passos: 
-1. Preencher o formulário para inscrição: [link](https://forms.gle/CeJ7NSbmf7zEEwiR7).
-2. Efetue o pagamento via PIX usando a chave que consta neste [link](https://github.com/pythoncampcbpf/pc2026/blob/main/chavepix.md)
-3. Envie comprovante para `pythoncamp@cbpf.br` com assunto:  
+Para ter a inscrição _confirmada_ são necessários 3 passos: 
+1. Preencher o formulário para inscrição através deste [link](https://forms.gle/CeJ7NSbmf7zEEwiR7).
+2. Efetuar o pagamento via PIX usando a chave que consta neste [link](https://github.com/pythoncampcbpf/pc2026/blob/main/chavepix.md)
+3. Enviar o comprovante para `pythoncamp@cbpf.br` com assunto:  
    `"Comprovante de Pagamento - Nome Completo"`
 
 **⚠️** É necessário que cada inscrito traga seu notebook pessoal.
