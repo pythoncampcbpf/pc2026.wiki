@@ -58,7 +58,8 @@ Obs:
 
 **📜 Certificados:** Disponíveis após o evento mediante solicitação por email.
 
-
+# ❓ FAQ (Perguntas Frequentes)
+Ver [link](https://github.com/pythoncampcbpf/pc2026/blob/main/fac.md).
 # Organização
 
 * **Contato:** pythoncamp@cbpf.br
