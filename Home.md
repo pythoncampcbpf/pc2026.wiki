@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/pythoncampcbpf/pc2026/blob/main/main-pythoncamp.png" width="1100">
+  <img src="https://github.com/pythoncampcbpf/pc2026/blob/main/main-pythoncamp.png" width="1200">
 </p>
 
 # Informações Gerais
@@ -21,9 +21,9 @@
 | **10:30 - 12:00** | Hands-on | Hands-on | Hands-on | Hands-on | Hands-on |
 | **Almoço** | | | | | |
 | **13:30-14:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
-| **14:30-15:30** | **Palestra** | **Palestra** | **Palestra** | Hands-on | Apresentações discentes |
+| **14:30-15:30** | **Palestra** | **Palestra** | Hands-on | **Palestra** | Apresentações discentes |
 | **Coffee-break** | | | | | |
-| **15:45-17:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
+| **15:45-17:45** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
 
 
 💻 Módulos Hands-on
