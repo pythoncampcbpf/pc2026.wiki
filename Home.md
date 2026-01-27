@@ -31,7 +31,7 @@
 | Módulo | Instrutores | Detalhes |
 | :--- | :--- | :--- |
 | Fases topológicas da matéria | Dr. Rodrigo Arouca e Dra. Tatiana Rappoport | [Acessar](https://drive.google.com/file/d/1KqELMiagQvdaXlf0l4slxcODr5ud4kkj/view) |
-| Estrutura eletrônica e Magnetismo | Dr. Flaviano José dos Santos e Dr. Ramon Cardias | [Acessar](https://drive.google.com/file/d/1cu6BwpQXORMclW_jzmApqv7TCgtluLWt/view) |
+| Estrutura eletrônica e Magnetismo | Dr. Flaviano Marchiori dos Santos e Dr. Ramon Cardias | [Acessar](https://drive.google.com/file/d/1RWLrV8g6oFUxon9rY1nn5PL1qM6UN9zs/view?usp=sharing) |
 | Matéria ativa | Dr. Alan Maioli e Dr. Rodrigo Coelho | [Acessar](https://drive.google.com/file/d/1xO1irl4TcUZlmXf7E2QdDaZS5Vxhi2fo/view) |
 | Teoria do Caos Clássico e Quântico | Dr. Henrique Lima e Dr. Marcelo Pires | [Acessar](https://drive.google.com/file/d/18QW0mGC_4AIny4F1JCirOYgKGHFynKCN/view) |
 
