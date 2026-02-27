@@ -36,7 +36,7 @@
 | Teoria do Caos Clássico e Quântico | Dr. Henrique Lima e Dr. Marcelo Pires | [Acessar](https://drive.google.com/file/d/18QW0mGC_4AIny4F1JCirOYgKGHFynKCN/view) |
 
 
-### 🎙️ Palestrantes convidados:
+# 🎙️ Palestrantes convidados:
 
 | Dia | Palestrante | Título da Palestra | 📄 |
 | :--- | :--- | :--- | :---: |
