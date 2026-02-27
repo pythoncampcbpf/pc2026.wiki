@@ -40,10 +40,10 @@
 
 | Dia | Palestrante | Título da Palestra | 📄 |
 | :--- | :--- | :--- | :---: |
-| 02/03 | Marcio de Menezes (UFF) |  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo) | [Link](#) |
-| 03/03 | Nei Lopes (CBPF) | Mean-field approach and numerical calculations using python | [https://drive.google.com/file/d/1npAkOSt-IIq4_Qx4IXIxd3QukaphEOzP/view?usp=sharing](#) |
-| 04/03 | Roseli Wedemann (UERJ) | Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada | [[Link](https://drive.google.com/file/d/1J3jCDdyDx6UdAGFYbajNgAXRcir9Vf3G/view?usp=sharing)](#) |
-| 05/03 | Gabriela Marques (CBPF) | Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna | [https://drive.google.com/file/d/1k5kuB64XBz2GnMXw1LANf4D0a4j48rN0/view?usp=sharing](#) |
+| 02/03 | Marcio de Menezes (UFF) |  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo) | - |
+| 03/03 | Nei Lopes (CBPF) | Mean-field approach and numerical calculations using python | [Acessar](https://drive.google.com/file/d/1npAkOSt-IIq4_Qx4IXIxd3QukaphEOzP/view?usp=sharing) |
+| 04/03 | Roseli Wedemann (UERJ) | Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada | [Acessar](https://drive.google.com/file/d/1J3jCDdyDx6UdAGFYbajNgAXRcir9Vf3G/view?usp=sharing) |
+| 05/03 | Gabriela Marques (CBPF) | Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna | [Acessar](https://drive.google.com/file/d/1k5kuB64XBz2GnMXw1LANf4D0a4j48rN0/view?usp=sharing) |
 
 
 # Inscrição
