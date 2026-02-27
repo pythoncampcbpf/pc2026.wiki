@@ -38,13 +38,12 @@
 
 ### 🎙️ Palestrantes convidados:
 
-| Dia | Palestrante (Instituição) | Título da Palestra | 📄 |
+| Dia | Palestrante | Título da Palestra | 📄 |
 | :--- | :--- | :--- | :---: |
-| 02/03 | **Marcio de Menezes** (UFF) | Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas | [Link](#) |
-| 03/03 | **Nei Lopes** (CBPF) | Mean-field approach and numerical calculations using python | [Link](#) |
-| 04/03 | **Roseli Wedemann** (UERJ) | Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada | [Link](#) |
-| 05/03 | **Gabriela Marques** (CBPF) | Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna | [Link](#) |
-
+| 02/03 | Marcio de Menezes (UFF) |  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo) | [Link](#) |
+| 03/03 | Nei Lopes (CBPF) | Mean-field approach and numerical calculations using python | [Link](#) |
+| 04/03 | Roseli Wedemann (UERJ) | Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada | [Link](#) |
+| 05/03 | Gabriela Marques (CBPF) | Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna | [Link](#) |
 
 
 # Inscrição
