@@ -36,11 +36,12 @@
 | Teoria do Caos Clássico e Quântico | Dr. Henrique Lima e Dr. Marcelo Pires | [Acessar](https://drive.google.com/file/d/18QW0mGC_4AIny4F1JCirOYgKGHFynKCN/view) |
 
 
+
 **🎙️ Palestrantes convidados:**
-* Gabriela Marques (CBPF) 
-* Marcio de Menezes (UFF)
-* Nei Lopes (CBPF) 
-* Roseli Wedemann (UERJ)
+* Segunda, 2/março: Marcio de Menezes (UFF) -  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo)
+* Terça, 3/março: Nei Lopes (CBPF) - Mean-field approach and numerical calculations using python 
+* Quarta, 4/março: Roseli Wedemann (UERJ) - Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada
+* Quinta, 5/março: Gabriela Marques (CBPF) - Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna
 
 # Inscrição
 
