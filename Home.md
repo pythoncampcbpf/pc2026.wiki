@@ -20,8 +20,8 @@
 | **Coffee-break** | | | | | |
 | **10:30 - 12:00** | Hands-on | Hands-on | Hands-on | Hands-on | Hands-on |
 | **Almoço** | | | | | |
-| **13:30-14:30** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
-| **14:30-15:30** | **Palestra** | **Palestra** | **Palestra** | **Palestra** | Apresentações discentes |
+| **14:00-15:00** | **Palestra** | **Palestra** | **Palestra** | **Palestra** | Apresentações discentes |
+| **15:00-16:00** | **Hands-on** | **Hands-on** | **Hands-on** | **Hands-on** | Apresentações discentes |
 | **Coffee-break** | | | | | |
 | **15:45-17:45** | Hands-on | Hands-on | Hands-on | Hands-on | Apresentações discentes |
 
