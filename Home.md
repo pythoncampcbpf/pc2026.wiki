@@ -38,10 +38,10 @@
 
 
 **🎙️ Palestrantes convidados:**
-* Segunda, 2/março: Marcio de Menezes (UFF) -  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo)
-* Terça, 3/março: Nei Lopes (CBPF) - Mean-field approach and numerical calculations using python 
-* Quarta, 4/março: Roseli Wedemann (UERJ) - Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada
-* Quinta, 5/março: Gabriela Marques (CBPF) - Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna
+* Segunda, 2/março: **Marcio de Menezes (UFF)** -  Monte Carlo em Física Estatística: Amostragem por importância e médias térmicas (Uma ODE a Paulo Murilo)
+* Terça, 3/março: **Nei Lopes (CBPF)** - Mean-field approach and numerical calculations using python 
+* Quarta, 4/março: **Roseli Wedemann (UERJ)** - Modelos de Memória Associativa em Psicologia e IA e a Relação com a Mecânica Estatística Generalizada
+* Quinta, 5/março: **Gabriela Marques (CBPF)** - Além do Melhor Ajuste: Confrontando Modelos Cosmológicos com Dados na Cosmologia Moderna
 
 # Inscrição
 
